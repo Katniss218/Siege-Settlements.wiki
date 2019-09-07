@@ -7,16 +7,16 @@ Numpad5 - Reset Camera
 
 Scroll Wheel - Zoom
 
-Mouse near the screen edge moves the camera in the respective direction.
+Cursor near the screen edge - Moves the camera in the respective direction.
 
 
 
 LMB - Select
 
-RMB - Move / Collect Resource
+RMB - Move / Mine Resource (can be used to remove trees from the map).
 
 L - Set the mouseovered building to "repair mode".
 
-B/N - Advance Construction.
+B, N - Advance Construction.
 
 T/Y - Rotate build preview.
