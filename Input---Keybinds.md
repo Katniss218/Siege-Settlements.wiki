@@ -33,6 +33,8 @@ RMB - Move to / Pick up resource / Pay resources
 
 T/Y - Rotate build preview
 
+TAB - Toggle object HUDs
+
 L - Set the mouseovered building to "repair mode"
 
 K - Resource payment speedup
