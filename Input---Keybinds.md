@@ -1,23 +1,48 @@
+***
+
+## v0.0_06 Pre-Alpha
+***
+
+General:
+
+LMB - Select
+
+RMB - Assign task
+
 W/A/S/D - Move Camera
 
-Q/E - Rotate Camera
+Q/E - Rotate Camera or Build Preview
+
+Mouse Wheel - Zoom Camera
 
 Numpad5 - Reset Camera
 
+L - Repair building (mouse over)
 
-Scroll Wheel - Zoom
+K - Resource payment speedup
 
-Cursor near the screen edge - Moves the camera in the respective direction.
+O - Dropoff resources to existing Resource Deposit
 
+P - Dropoff resources to new Resource Deposit
 
+TAB - Toggle object HUD
 
-LMB - Select
-RMB - Move / Mine Resource (can be used to remove trees from the map).
-L - Set the mouseovered building to "repair mode".
-B, N - Advance Construction.
-T/Y - Rotate build preview.
+Editor:
+
+1 - Set faction Id to 0
+
+2 - Set faction Id to 1
+
+8 - Spawn Resource Deposit "resource.pine"
+
+9 - Spawn Resource Deposit "resource.wood"
+
+0 - Spawn Resource Deposit "resource.stone"
+
+***
 
 ## v0.0_05 Pre-Alpha
+***
 
 W/A/S/D - Move Camera
 
@@ -48,7 +73,7 @@ P - Dropoff resources to new deposit(s)
 2 - Set factionId to 2
 
 9 - Spawn resource deposit "resource.wood"
-
+``
 0 - Spawn resource deposit "resource.stone"
 
 Pause/Break - Pause/Unpause the game
